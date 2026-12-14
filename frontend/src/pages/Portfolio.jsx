@@ -76,6 +76,48 @@ const PROJECTS = [
             "Developed a Computer Vision system for automated airport security screening using X-ray image analysis to detect prohibited objects and concealed threats. The project covered dataset engineering, image preprocessing, annotation, model training, evaluation and deployment of intelligent AI-assisted security inspection workflows.",
         technologies:
             "Computer Vision • X-ray Imaging • Deep Learning • Object Detection • Security AI"
+    },
+    {
+        title: "Freight Rate Prediction",
+        description:
+            "Built a five-scale LSTM for the Spotter Freight Rate Prediction Challenge. The model combines shipment details with historical pricing patterns using attention and gated fusion. Trained on January through September 2025 data, it achieved a median absolute error of $26.72 and a mean absolute error of $97.34 on 4,853 October validation records.",
+        technologies:
+            "Time Series • LSTM • Cross-Attention • Chronological Validation"
+    },
+    {
+        title: "Love Vet AI",
+        description:
+            "Built a veterinary support MVP that connects pet owners with clinics. The system combines multimodal intake, pet history and veterinary knowledge retrieval to help assess urgency, match owners with veterinarians and check appointment availability.",
+        technologies:
+            "Multimodal AI • RAG • Vector Search • Veterinary Workflows"
+    },
+    {
+        title: "Exoplanet Habitability Prediction",
+        description:
+            "Developed a classification pipeline using candidate data from the NASA Exoplanet Archive. The workflow cleans observations, encodes features and balances classes to explore which candidates meet the project’s habitability criteria.",
+        technologies:
+            "Data Science • Feature Engineering • SMOTE • GridSearchCV"
+    },
+    {
+        title: "Real-Time Analytics Architecture",
+        description:
+            "Designed a multi-tenant analytics platform for a SaaS engineering assessment. The design addresses traffic spikes, data privacy and migration costs. Python scripts check data integrity and flag anomalies in the supplied sample events.",
+        technologies:
+            "System Design • Event Processing • Python • Anomaly Detection"
+    },
+    {
+        title: "CRM Lead Management",
+        description:
+            "Built a single-page CRM prototype that validates contact details, saves leads across browser sessions and lets users update deal stages directly on each card. A confirmation step protects against accidental deletion.",
+        technologies:
+            "React • Vite • JavaScript • Local Storage"
+    },
+    {
+        title: "Download Speed Tester",
+        description:
+            "Built a Python utility that measures download throughput for a chosen URL. It runs ten sequential requests and reports average response time, total data transferred and download speed in MB/s.",
+        technologies:
+            "Python • HTTP • Performance Measurement"
     }
 ];
 
