@@ -14,6 +14,7 @@ const ROUTES = [
   { path: '/', changefreq: 'weekly', priority: '1.0' },
   { path: '/chat', changefreq: 'weekly', priority: '0.9' },
   { path: '/services', changefreq: 'weekly', priority: '0.9' },
+  { path: '/services/portfolio/love-vet-ai', changefreq: 'monthly', priority: '0.8' },
   { path: '/services/portfolio', changefreq: 'monthly', priority: '0.8' },
   { path: '/solutions', changefreq: 'monthly', priority: '0.8' },
   { path: '/solutions/health-support-ai', changefreq: 'monthly', priority: '0.7' },

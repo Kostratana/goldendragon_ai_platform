@@ -12,6 +12,7 @@ import Navbar from "../components/navigation/Navbar";
 import Home from "../pages/Home";
 import Chat from "../pages/Chat";
 import Services from "../pages/Services";
+import LoveVetDemo from "../pages/LoveVetDemo";
 import Portfolio from "../pages/Portfolio";
 import AISolutions from "../pages/AISolutions";
 import HealthSupportAI from "../pages/HealthSupportAI";
@@ -110,6 +111,8 @@ function AppRouter() {
                         path="/services"
                         element={<Services />}
                     />
+
+                    <Route path="/services/portfolio/love-vet-ai" element={<LoveVetDemo />} />
 
                     <Route
                         path="/services/portfolio"

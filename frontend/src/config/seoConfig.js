@@ -38,6 +38,16 @@ export const seoConfig = {
     twitterTitle: 'AI Services & Development',
     twitterDescription: 'Professional AI development and consulting services for your business.',
   },
+  '/services/portfolio/love-vet-ai': {
+    title: 'Love Vet AI Demo | Golden Dragon AI',
+    description: 'Explore a sample veterinary visit from pet intake to a clinic appointment in Love Vet AI.',
+    canonical: `${BASE_URL}/services/portfolio/love-vet-ai`,
+    ogTitle: 'Love Vet AI Demo',
+    ogDescription: 'Follow a sample case through the veterinary support platform.',
+    ogType: 'website',
+    twitterTitle: 'Love Vet AI Demo',
+    twitterDescription: 'Explore veterinary intake, clinic matching and appointment booking.',
+  },
   '/services/portfolio': {
     title: 'AI Development Portfolio & Projects | Golden Dragon AI',
     description: 'Explore selected AI projects spanning enterprise platforms, computer vision, intelligent automation, optimization systems, and applied research initiatives.',

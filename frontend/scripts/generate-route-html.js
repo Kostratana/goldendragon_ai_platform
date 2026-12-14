@@ -24,6 +24,7 @@ const EXPECTED_ROUTES = [
     "/chat",
     "/services",
     "/services/portfolio",
+    "/services/portfolio/love-vet-ai",
     "/solutions",
     "/solutions/health-support-ai",
     "/solutions/animal-health",
@@ -262,7 +263,7 @@ function validateConfiguration(entries, sitemap) {
     const canonicalUrls = [];
     const outputPaths = [];
 
-    assert.equal(entries.length, 11, "seoConfig must contain exactly 11 routes");
+    assert.equal(entries.length, 12, "seoConfig must contain exactly 12 routes");
     assertSameSet(routes, EXPECTED_ROUTES, "seoConfig routes");
 
     for (const [route, metadata] of entries) {
@@ -299,8 +300,8 @@ function validateConfiguration(entries, sitemap) {
         outputPaths.push(getOutputPath(route));
     }
 
-    assert.equal(new Set(canonicalUrls).size, 11, "Canonical URLs must be unique");
-    assert.equal(new Set(outputPaths).size, 11, "Output paths must be unique");
+    assert.equal(new Set(canonicalUrls).size, 12, "Canonical URLs must be unique");
+    assert.equal(new Set(outputPaths).size, 12, "Output paths must be unique");
 
     const sitemapUrls = [...sitemap.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/gi)]
         .map((match) => match[1]);
@@ -412,7 +413,7 @@ async function main() {
     assert.deepEqual(
         actualOutputPaths,
         expectedOutputPaths,
-        "dist must contain exactly the 11 configured route shells"
+        "dist must contain exactly the 12 configured route shells"
     );
 
     console.log(`Generated ${renderedRoutes.length} route-specific HTML shells:`);

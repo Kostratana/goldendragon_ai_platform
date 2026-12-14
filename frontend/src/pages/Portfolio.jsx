@@ -86,6 +86,7 @@ const PROJECTS = [
     },
     {
         title: "Love Vet AI",
+        demoPath: "/services/portfolio/love-vet-ai",
         description:
             "Built a veterinary support MVP that connects pet owners with clinics. The system combines multimodal intake, pet history and veterinary knowledge retrieval to help assess urgency, match owners with veterinarians and check appointment availability.",
         technologies:
@@ -519,6 +520,11 @@ export default function Portfolio() {
                                         {project.technologies}
                                     </T>
                                 </p>
+                                {project.demoPath && (
+                                    <Link to={project.demoPath} style={{ color: GOLD, fontFamily: FONT_CINZEL }}>
+                                        <T>Explore the demo</T> →
+                                    </Link>
+                                )}
                             </div>
 
                             {index < PROJECTS.length - 1 && (
