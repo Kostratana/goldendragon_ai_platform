@@ -36,8 +36,7 @@ import healthSupportImage from "../assets/health-support-ai.png";
 const HERO_TITLE =
     "Food as Healing MVP";
 
-const HERO_SUBTITLE =
-    "An intelligent AI assistant helping people make healthier food choices through computer vision, nutritional intelligence and personalized health analysis.";
+
 
 const PROJECT_MODES = {
     CHAT: "mvp1_food_safety_ai"
@@ -166,42 +165,9 @@ After upload, I will extract the text, check the ingredients against the knowled
 
 The result is informational product analysis and does not replace advice from a doctor, dietitian or other qualified specialist.`;
 
-const PROJECT_DESCRIPTION = [
-    {
-        title: "Project Overview",
-        text:
-            "Food as Healing MVP is an intelligent healthcare assistant for preventive nutrition and personalized health support."
-    },
-    {
-        title: "Food Ingredient Analysis",
-        text:
-            "Users simply scan food packaging or upload a product image into the chat. The AI automatically recognizes ingredients, detects potentially harmful food additives, explains their purpose in clear language, evaluates possible health risks and recommends healthier alternatives before the product is purchased. The objective is to help people make informed nutritional decisions directly in the store."
-    },
-    {
-        title: "Personal Health Assessment",
-        text:
-            "The platform creates an individual health profile through an intelligent questionnaire covering lifestyle, nutrition, daily habits, symptoms, allergies and personal preferences. Based on this information, the AI evaluates the user's current condition and prepares personalized nutrition recommendations tailored to individual health goals rather than generic dietary advice."
-    },
-    {
-        title: "Body Symmetry & Inflammation Analysis",
-        text:
-            "Food as Healing MVP extends nutritional analysis with Computer Vision. Using smartphone images, the system analyzes body symmetry and posture, while the planned multimodal pipeline combines movement analysis with infrared imaging concepts to identify potential signs of inflammation. Visual analysis is combined with questionnaire results to generate more personalized health insights and nutritional recommendations."
-    },
-    {
-        title: "Core Mission",
-        text:
-            "The primary mission of Food as Healing MVP is to help people identify harmful food ingredients before purchase, better understand the impact of nutrition on long-term health and receive intelligent AI-powered recommendations that support preventive healthcare. Instead of reacting to health problems after they occur, the platform encourages healthier everyday decisions through accessible AI assistance."
-    }
-];
 
-const CURRENT_DEVELOPMENT_ITEMS = [
-    "Google Cloud backend",
-    "Retrieval-Augmented Generation (RAG)",
-    "Supabase database",
-    "Prompt orchestration system",
-    "AI orchestration pipeline",
-    "Product knowledge pipeline"
-];
+
+
 
 export default function HealthSupportAI() {
 
@@ -234,10 +200,7 @@ export default function HealthSupportAI() {
             }
         );
 
-    const translatedHeroSubtitle =
-        useTranslatedText(
-            HERO_SUBTITLE
-        );
+
 
     const translatedProjectBannerAlt =
         useTranslatedText(
@@ -403,67 +366,11 @@ export default function HealthSupportAI() {
             "0 0 26px rgba(216,176,122,0.30), 0 0 58px rgba(255,140,0,0.12)"
     };
 
-    const heroSubtitleStyle = {
-        color: TEXT,
-        fontFamily: FONT_IM_FELL,
-        fontWeight: "400",
-        fontSize:
-            isMobile
-                ? "20px"
-                : isTablet
-                    ? "23px"
-                    : "27px",
-        letterSpacing:
-            isMobile
-                ? "0.01em"
-                : "0.03em",
-        lineHeight:
-            isMobile
-                ? "1.55"
-                : "1.65",
-        margin: 0,
-        maxWidth: "820px",
-        marginInline: "auto",
-        textAlign: "center",
-        textShadow:
-            "0 0 16px rgba(216,176,122,0.16)"
-    };
 
-    const paragraphStyle = {
-        color: TEXT,
-        fontFamily: FONT_IM_FELL,
-        fontSize:
-            isMobile
-                ? "18px"
-                : isTablet
-                    ? "20px"
-                    : "22px",
-        lineHeight:
-            isMobile
-                ? 1.75
-                : 1.82,
-        letterSpacing: "0.01em",
-        margin: 0,
-        textAlign: "center"
-    };
 
-    const smallHeadingStyle = {
-        color: GOLD,
-        fontFamily: FONT_CINZEL,
-        fontSize:
-            isMobile
-                ? "21px"
-                : isTablet
-                    ? "23px"
-                    : "26px",
-        fontWeight: "700",
-        lineHeight: 1.32,
-        letterSpacing: "0.04em",
-        margin: 0,
-        textAlign: "center",
-        textShadow:
-            "0 0 15px rgba(216,176,122,0.18)"
-    };
+
+
+
 
     function stopAssistantVoice() {
 
@@ -1362,11 +1269,7 @@ export default function HealthSupportAI() {
                         text={translatedHeroTitle}
                     />
 
-                    <AnimatedInkText
-                        as="p"
-                        style={heroSubtitleStyle}
-                        text={translatedHeroSubtitle}
-                    />
+
                 </div>
             </section>
 
@@ -1391,7 +1294,7 @@ export default function HealthSupportAI() {
                         maxWidth:
                             isMobile
                                 ? "100%"
-                                : "680px",
+                                : "600px",
                         aspectRatio: "1796 / 876",
                         objectFit: "cover",
                         margin: "0 auto",
@@ -1406,6 +1309,17 @@ export default function HealthSupportAI() {
                             `
                     }}
                 />
+            </section>
+
+            <section style={{ position: "relative", zIndex: 2, maxWidth: "820px", margin: "0 auto", padding: `0 ${pagePaddingX} ${sectionSpacing}`, boxSizing: "border-box" }}>
+                <h2 style={{ color: GOLD, fontFamily: FONT_CINZEL_DECORATIVE }}>
+                    <T>Food as Healing — Project Promo</T>
+                </h2>
+                <video controls playsInline preload="none" poster="/food-as-healing-poster.jpg"
+                    aria-label="Food as Healing project promo"
+                    style={{ display: "block", width: "100%", aspectRatio: "16 / 9", borderRadius: "16px", background: "#050505" }}>
+                    <source src="/food-as-healing-demo.mp4" type="video/mp4" />
+                </video>
             </section>
 
             <section
@@ -1551,148 +1465,6 @@ export default function HealthSupportAI() {
                             }
                         />
                     ))}
-                </div>
-            </section>
-
-            <section
-                style={{
-                    position: "relative",
-                    zIndex: 2,
-                    paddingLeft: pagePaddingX,
-                    paddingRight: pagePaddingX,
-                    paddingBottom: sectionSpacing,
-                    boxSizing: "border-box"
-                }}
-            >
-                <div
-                    style={{
-                        maxWidth: maxTextWidth,
-                        margin: "0 auto",
-                        display: "flex",
-                        flexDirection: "column",
-                        gap:
-                            isMobile
-                                ? "54px"
-                                : "48px"
-                    }}
-                >
-                    {PROJECT_DESCRIPTION.map((section) => (
-                        <div
-                            key={section.title}
-                            style={{
-                                display: "flex",
-                                flexDirection: "column",
-                                alignItems: "center",
-                                gap:
-                                    isMobile
-                                        ? "12px"
-                                        : "14px",
-                                textAlign: "center"
-                            }}
-                        >
-                            <h2 style={smallHeadingStyle}>
-                                <T>
-                                    {section.title}
-                                </T>
-                            </h2>
-
-                            <p style={paragraphStyle}>
-                                <T>
-                                    {section.text}
-                                </T>
-                            </p>
-                        </div>
-                    ))}
-                </div>
-            </section>
-
-            <section
-                style={{
-                    position: "relative",
-                    zIndex: 2,
-                    paddingLeft: pagePaddingX,
-                    paddingRight: pagePaddingX,
-                    paddingBottom: sectionSpacing,
-                    boxSizing: "border-box"
-                }}
-            >
-                <div
-                    style={{
-                        maxWidth: maxTextWidth,
-                        margin: "0 auto",
-                        display: "flex",
-                        flexDirection: "column",
-                        gap:
-                            isMobile
-                                ? "22px"
-                                : "28px",
-                        textAlign: "center"
-                    }}
-                >
-                    <h2 style={smallHeadingStyle}>
-                        <T>
-                            Current Platform
-                        </T>
-                    </h2>
-
-                    <p style={paragraphStyle}>
-                        <T>
-                            The current platform already includes a production-oriented AI infrastructure consisting of:
-                        </T>
-                    </p>
-
-                    <div
-                        style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            alignItems: "center",
-                            gap:
-                                isMobile
-                                    ? "10px"
-                                    : "12px",
-                            color: TEXT,
-                            fontFamily: FONT_IM_FELL,
-                            fontSize:
-                                isMobile
-                                    ? "18px"
-                                    : "21px",
-                            lineHeight: 1.65,
-                            textAlign: "center"
-                        }}
-                    >
-                        {CURRENT_DEVELOPMENT_ITEMS.map((item) => (
-                            <div
-                                key={item}
-                                style={{
-                                    display: "flex",
-                                    alignItems: "baseline",
-                                    justifyContent: "center",
-                                    gap: "10px",
-                                    width: "100%"
-                                }}
-                            >
-                                <span
-                                    aria-hidden="true"
-                                    style={{
-                                        color: GOLD,
-                                        flex: "0 0 auto"
-                                    }}
-                                >
-                                    •
-                                </span>
-
-                                <T>
-                                    {item}
-                                </T>
-                            </div>
-                        ))}
-                    </div>
-
-                    <p style={paragraphStyle}>
-                        <T>
-                            The platform is designed as a scalable foundation for a fully integrated intelligent healthcare assistant, with future expansion toward multimodal health analysis, personalized nutrition and preventive health support.
-                        </T>
-                    </p>
                 </div>
             </section>
 
