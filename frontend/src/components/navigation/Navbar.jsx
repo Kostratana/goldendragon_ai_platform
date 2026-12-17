@@ -58,7 +58,7 @@ inside JSX.
 */
 const SOLUTIONS_LINKS = [
     {
-        label: "Health Support AI",
+        label: "Food as Healing MVP",
         to: "/solutions/health-support-ai"
     },
     {

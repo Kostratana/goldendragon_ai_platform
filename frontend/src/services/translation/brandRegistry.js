@@ -23,6 +23,7 @@ export const BRAND_TERMS =
         "NDA",
         "OCR",
         "Health Support AI",
+        "Food as Healing MVP",
         "Equine Health AI",
         "Motion Analysis",
         "Biomechanics Analysis",

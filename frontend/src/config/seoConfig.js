@@ -59,13 +59,13 @@ export const seoConfig = {
     twitterDescription: 'Proprietary AI technologies and intelligent systems currently in development.',
   },
   '/solutions/health-support-ai': {
-    title: 'Food Safety & Health Support AI | Golden Dragon AI',
+    title: 'Food as Healing MVP | Golden Dragon AI',
     description: 'Explore AI-powered health support and food safety analysis using multimodal intelligence to identify harmful additives and assess nutritional information.',
     canonical: `${BASE_URL}/solutions/health-support-ai`,
-    ogTitle: 'Health Support AI',
+    ogTitle: 'Food as Healing MVP',
     ogDescription: 'Advanced food safety and health analysis using multimodal AI intelligence.',
     ogType: 'website',
-    twitterTitle: 'Health Support AI',
+    twitterTitle: 'Food as Healing MVP',
     twitterDescription: 'Food safety detection and nutritional analysis powered by AI.',
   },
   '/solutions/animal-health': {

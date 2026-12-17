@@ -74,7 +74,7 @@ const TECHNOLOGY_AREAS = [
 
 const AVAILABLE_SOLUTIONS = [
     {
-        label: "Health Support AI",
+        label: "Food as Healing MVP",
         to: "/solutions/health-support-ai"
     },
     {

@@ -9,6 +9,12 @@ const demos = [
         description: "Try a veterinary appointment assistant with text and voice chat, photo text recognition, and short video analysis. The clinic and its data are fictional.",
         example: 'Ask “How should I prepare for a visit?” and open Retrieved sources (RAG) to see the clinic document supplied to the assistant.',
         url: "https://lovevet.goldendragonai.com/chat"
+    },
+    {
+        name: "Food as Healing",
+        description: "Explore the Food as Healing MVP for food-label and ingredient analysis.",
+        example: "Open the demo and upload a photo of a food package to try the existing prototype.",
+        url: "/solutions/health-support-ai#demo"
     }
 ];
 

@@ -34,7 +34,7 @@ import {
 import healthSupportImage from "../assets/health-support-ai.png";
 
 const HERO_TITLE =
-    "Health Support AI";
+    "Food as Healing MVP";
 
 const HERO_SUBTITLE =
     "An intelligent AI assistant helping people make healthier food choices through computer vision, nutritional intelligence and personalized health analysis.";
@@ -82,10 +82,10 @@ function localizedChatContext(userMessage, requestLanguage, uploadContext = null
 
     if (requestLanguage === "ru") {
 
-        return `Вы отвечаете внутри страницы Health Support AI MVP 1. Пользователь тестирует анализ пищевых продуктов по фото упаковки. Если пользователь спрашивает про этот продукт, используйте контекст последнего загруженного изображения. Отвечайте строго на русском языке.${productContext}\n\nСообщение пользователя: ${userMessage}`;
+        return `Вы отвечаете внутри страницы Food as Healing MVP. Пользователь тестирует анализ пищевых продуктов по фото упаковки. Если пользователь спрашивает про этот продукт, используйте контекст последнего загруженного изображения. Отвечайте строго на русском языке.${productContext}\n\nСообщение пользователя: ${userMessage}`;
     }
 
-    return `You are answering inside the Health Support AI MVP 1 page. The user is testing food product analysis from package photos. If the user asks about this product, use the last uploaded image context. Reply strictly in English.${productContext}\n\nUser message: ${userMessage}`;
+    return `You are answering inside the Food as Healing MVP page. The user is testing food product analysis from package photos. If the user asks about this product, use the last uploaded image context. Reply strictly in English.${productContext}\n\nUser message: ${userMessage}`;
 }
 
 function isProductFollowUp(text) {
@@ -127,7 +127,7 @@ function buildFollowUpPromptPayload(uploadContext, userMessage, requestLanguage)
 }
 
 const MVP_WELCOME_RU =
-    `Здравствуйте. Это MVP 1 Health Support AI: первый тестовый модуль Golden Dragon AI для анализа продуктов питания по фото упаковки.
+    `Здравствуйте. Это Food as Healing MVP: первый тестовый модуль Golden Dragon AI для анализа продуктов питания по фото упаковки.
 
 Что можно проверить сейчас:
 - извлечение ингредиентов с изображения;
@@ -147,7 +147,7 @@ const MVP_WELCOME_RU =
 Результаты являются информационным анализом продукта и не заменяют консультацию врача, диетолога или другого профильного специалиста.`;
 
 const MVP_WELCOME_EN =
-    `Welcome. This is MVP 1 Health Support AI: the first Golden Dragon AI test module for food product analysis from package photos.
+    `Welcome. This is Food as Healing MVP: the first Golden Dragon AI test module for food product analysis from package photos.
 
 What you can test now:
 - ingredient extraction from images;
@@ -170,7 +170,7 @@ const PROJECT_DESCRIPTION = [
     {
         title: "Project Overview",
         text:
-            "Health Support AI is an intelligent healthcare assistant for preventive nutrition and personalized health support."
+            "Food as Healing MVP is an intelligent healthcare assistant for preventive nutrition and personalized health support."
     },
     {
         title: "Food Ingredient Analysis",
@@ -185,12 +185,12 @@ const PROJECT_DESCRIPTION = [
     {
         title: "Body Symmetry & Inflammation Analysis",
         text:
-            "Health Support AI extends nutritional analysis with Computer Vision. Using smartphone images, the system analyzes body symmetry and posture, while the planned multimodal pipeline combines movement analysis with infrared imaging concepts to identify potential signs of inflammation. Visual analysis is combined with questionnaire results to generate more personalized health insights and nutritional recommendations."
+            "Food as Healing MVP extends nutritional analysis with Computer Vision. Using smartphone images, the system analyzes body symmetry and posture, while the planned multimodal pipeline combines movement analysis with infrared imaging concepts to identify potential signs of inflammation. Visual analysis is combined with questionnaire results to generate more personalized health insights and nutritional recommendations."
     },
     {
         title: "Core Mission",
         text:
-            "The primary mission of Health Support AI is to help people identify harmful food ingredients before purchase, better understand the impact of nutrition on long-term health and receive intelligent AI-powered recommendations that support preventive healthcare. Instead of reacting to health problems after they occur, the platform encourages healthier everyday decisions through accessible AI assistance."
+            "The primary mission of Food as Healing MVP is to help people identify harmful food ingredients before purchase, better understand the impact of nutrition on long-term health and receive intelligent AI-powered recommendations that support preventive healthcare. Instead of reacting to health problems after they occur, the platform encourages healthier everyday decisions through accessible AI assistance."
     }
 ];
 
@@ -1422,8 +1422,10 @@ export default function HealthSupportAI() {
                 }}
             >
                 <div
+                    id="demo"
                     ref={chatFrameRef}
                     style={{
+                        scrollMarginTop: "120px",
                         width:
                             chatFrameSize
                                 ? `${chatFrameSize.width}px`
