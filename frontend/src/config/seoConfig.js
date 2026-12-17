@@ -108,6 +108,16 @@ export const seoConfig = {
     twitterTitle: 'Luxury Concierge AI',
     twitterDescription: 'AI-powered luxury service platform with personalized intelligence.',
   },
+  '/demos': {
+    title: 'Live AI Demos | Golden Dragon AI',
+    description: 'Try interactive demos from Golden Dragon AI, starting with Love Vet AI and its veterinary chat, voice, image analysis, and document retrieval features.',
+    canonical: `${BASE_URL}/demos`,
+    ogTitle: 'Live AI Demos',
+    ogDescription: 'Try Love Vet AI and explore interactive demos from Golden Dragon AI.',
+    ogType: 'website',
+    twitterTitle: 'Live AI Demos',
+    twitterDescription: 'Explore interactive demos from Golden Dragon AI.',
+  },
   '/news': {
     title: 'AI Research, Product News & Updates | Golden Dragon AI',
     description: 'Read the latest Golden Dragon AI news, including research announcements, product developments, platform updates, and insights from ongoing AI innovation work.',

@@ -49,4 +49,8 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <loc>https://www.goldendragonai.com/news</loc>
   </url>
 
+  <url>
+    <loc>https://www.goldendragonai.com/demos</loc>
+  </url>
+
 </urlset>

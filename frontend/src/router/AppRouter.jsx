@@ -20,6 +20,7 @@ import UnderwaterInspectionAI from "../pages/UnderwaterInspectionAI";
 import QuantumTradingAI from "../pages/QuantumTradingAI";
 import LuxuryConciergeAI from "../pages/LuxuryConciergeAI";
 import News from "../pages/News";
+import LiveDemos from "../pages/LiveDemos";
 
 import { getSeoData } from "../config/seoConfig";
 
@@ -150,6 +151,8 @@ function AppRouter() {
                         path="/news"
                         element={<News />}
                     />
+
+                    <Route path="/demos" element={<LiveDemos />} />
 
                 </Routes>
 

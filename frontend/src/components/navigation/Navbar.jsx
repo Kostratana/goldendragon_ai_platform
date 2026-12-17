@@ -460,6 +460,14 @@ export default function Navbar() {
                     />
 
                     <NavButton
+                        to="/demos"
+                        text="LIVE DEMO"
+                        active={pathname === "/demos"}
+                        isMobile={isMobile}
+                        isTablet={isTablet}
+                    />
+
+                    <NavButton
                         to="/news"
                         text="NEWS"
                         active={pathname === "/news"}
