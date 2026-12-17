@@ -12,6 +12,7 @@ const demos = [
     },
     {
         name: "Food as Healing",
+        video: "/food-as-healing-demo.mp4",
         description: "Explore the Food as Healing MVP for food-label and ingredient analysis.",
         example: "Open the demo and upload a photo of a food package to try the existing prototype.",
         url: "/solutions/health-support-ai#demo"
@@ -31,6 +32,17 @@ export default function LiveDemos() {
                             <h2 style={{ color: GOLD, fontFamily: FONT_CINZEL_DECORATIVE, marginTop: 0 }} data-no-translate>{demo.name}</h2>
                             <p><T>{demo.description}</T></p>
                             <p><T>{demo.example}</T></p>
+                            {demo.video && (
+                                <video
+                                    controls
+                                    playsInline
+                                    preload="none"
+                                    aria-label={`${demo.name} project presentation`}
+                                    style={{ display: "block", width: "100%", maxHeight: "60vh", borderRadius: "12px", background: "#050505" }}
+                                >
+                                    <source src={demo.video} type="video/mp4" />
+                                </video>
+                            )}
                             <a href={demo.url} style={{ display: "inline-block", color: GOLD, fontFamily: FONT_CINZEL_DECORATIVE, border: "1px solid rgba(216,176,122,0.42)", borderRadius: "12px", padding: "9px 18px", textDecoration: "none", marginTop: "12px" }}>
                                 <T>Launch Demo</T>
                             </a>
