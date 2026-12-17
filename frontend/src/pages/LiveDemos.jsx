@@ -1,3 +1,4 @@
+import { Fragment, useRef, useState } from "react";
 import Footer from "../components/Footer";
 import { T } from "../services/translation";
 import { GOLD, TEXT } from "../theme/colors";
@@ -19,6 +20,33 @@ const demos = [
     }
 ];
 
+function ProjectTrailer({ src }) {
+    const player = useRef(null);
+    const [started, setStarted] = useState(false);
+    return (
+        <section aria-labelledby="food-trailer-title" style={{ color: GOLD }}>
+            <h2 id="food-trailer-title" style={{ fontFamily: FONT_CINZEL_DECORATIVE }}>
+                <T>Food as Healing — Project Promo</T>
+            </h2>
+            <div style={{ position: "relative", border: "1px solid rgba(216,176,122,0.42)", borderRadius: "16px", overflow: "hidden", background: "#050505" }}>
+                <video ref={player} controls playsInline preload="none"
+                    poster="/food-as-healing-poster.jpg"
+                    aria-label="Food as Healing project promo"
+                    onPlay={() => setStarted(true)}
+                    style={{ display: "block", width: "100%", aspectRatio: "16 / 9", objectFit: "contain" }}>
+                    <source src={src} type="video/mp4" />
+                </video>
+                {!started && (
+                    <button type="button" onClick={() => { void player.current?.play().catch(() => {}); }}
+                        style={{ position: "absolute", top: "50%", left: "50%", transform: "translate(-50%, -50%)", border: "1px solid", borderRadius: "999px", padding: "12px 20px", background: "#160e08", color: GOLD, cursor: "pointer", fontFamily: FONT_CINZEL_DECORATIVE }}>
+                        <span aria-hidden="true">▶ </span><T>Watch Project Promo</T>
+                    </button>
+                )}
+            </div>
+        </section>
+    );
+}
+
 export default function LiveDemos() {
     return (
         <main style={{ minHeight: "100vh", background: "linear-gradient(to bottom, #050505, #080603, #050505)", color: TEXT, fontFamily: FONT_IM_FELL }}>
@@ -28,25 +56,17 @@ export default function LiveDemos() {
                 </h1>
                 <div style={{ display: "grid", gap: "24px" }}>
                     {demos.map((demo) => (
-                        <article key={demo.url} style={{ border: "1px solid rgba(216,176,122,0.25)", borderRadius: "18px", padding: "clamp(22px, 4vw, 40px)", background: "rgba(216,176,122,0.045)", boxShadow: "0 0 26px rgba(216,176,122,0.08)", fontSize: "clamp(18px, 2vw, 22px)", lineHeight: 1.6 }}>
+                        <Fragment key={demo.url}>
+                        {demo.video && <ProjectTrailer src={demo.video} />}
+                        <article style={{ border: "1px solid rgba(216,176,122,0.25)", borderRadius: "18px", padding: "clamp(22px, 4vw, 40px)", background: "rgba(216,176,122,0.045)", boxShadow: "0 0 26px rgba(216,176,122,0.08)", fontSize: "clamp(18px, 2vw, 22px)", lineHeight: 1.6 }}>
                             <h2 style={{ color: GOLD, fontFamily: FONT_CINZEL_DECORATIVE, marginTop: 0 }} data-no-translate>{demo.name}</h2>
                             <p><T>{demo.description}</T></p>
                             <p><T>{demo.example}</T></p>
-                            {demo.video && (
-                                <video
-                                    controls
-                                    playsInline
-                                    preload="none"
-                                    aria-label={`${demo.name} project presentation`}
-                                    style={{ display: "block", width: "100%", maxHeight: "60vh", borderRadius: "12px", background: "#050505" }}
-                                >
-                                    <source src={demo.video} type="video/mp4" />
-                                </video>
-                            )}
                             <a href={demo.url} style={{ display: "inline-block", color: GOLD, fontFamily: FONT_CINZEL_DECORATIVE, border: "1px solid rgba(216,176,122,0.42)", borderRadius: "12px", padding: "9px 18px", textDecoration: "none", marginTop: "12px" }}>
                                 <T>Launch Demo</T>
                             </a>
                         </article>
+                        </Fragment>
                     ))}
                 </div>
             </section>
